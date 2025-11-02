@@ -1,0 +1,7 @@
+Flask
+opencv-python
+deepface
+numpy
+pillow
+tensorflow
+sqlalchemy
